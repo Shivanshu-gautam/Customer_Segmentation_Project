@@ -1,0 +1,2 @@
+Inertia (WCSS): 65.57
+Silhouette Score: 0.5547
